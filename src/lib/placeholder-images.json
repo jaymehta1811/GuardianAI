@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "dashboard-password",
+      "description": "Illustration of a key and lock for password generator",
+      "imageUrl": "https://picsum.photos/seed/dash1/200/150",
+      "imageHint": "lock key"
+    },
+    {
+      "id": "dashboard-phishing",
+      "description": "Illustration of email and fishing hook for phishing detector",
+      "imageUrl": "https://picsum.photos/seed/dash2/200/150",
+      "imageHint": "email fishing"
+    },
+    {
+      "id": "dashboard-privacy",
+      "description": "Illustration of an eye for privacy advisor",
+      "imageUrl": "https://picsum.photos/seed/dash3/200/150",
+      "imageHint": "eye privacy"
+    },
+    {
+      "id": "dashboard-threats",
+      "description": "Illustration of a computer virus for threat hub",
+      "imageUrl": "https://picsum.photos/seed/dash4/200/150",
+      "imageHint": "virus alert"
+    },
+    {
+      "id": "dashboard-scanner",
+      "description": "Illustration of a magnifying glass over a computer chip",
+      "imageUrl": "https://picsum.photos/seed/dash5/200/150",
+      "imageHint": "scanner chip"
+    },
+    {
+      "id": "dashboard-live-scanner",
+      "description": "Illustration of a webcam scanning a screen",
+      "imageUrl": "https://picsum.photos/seed/dash6/200/150",
+      "imageHint": "webcam screen"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+import { Loader2 } from 'lucide-react';
+import { cn } from '@/lib/utils';
+import { cva, type VariantProps } from 'class-variance-authority';
+
+const spinnerVariants = cva('animate-spin text-primary', {
+  variants: {
+    size: {
+      default: 'h-4 w-4',
+      sm: 'h-2 w-2',
+      lg: 'h-8 w-8',
+      icon: 'h-10 w-10',
+    },
+  },
+  defaultVariants: {
+    size: 'default',
+  },
+});
+
+interface SpinnerProps extends VariantProps<typeof spinnerVariants> {
+  className?: string;
+}
+
+export const Spinner = ({ size, className }: SpinnerProps) => {
+  return <Loader2 className={cn(spinnerVariants({ size }), className)} />;
+};
